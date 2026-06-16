@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Maharashtra Tourism - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <img src="images/bus9.png" width="80" alt="Maharashtra Tourism logo">
+    <h1>Maharashtra Tourism</h1>
+    <p>Explore the Beauty of Maharashtra</p>
+</header>
+
+<nav class="site-nav">
+    <a class="active" href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="bus.html">Bus Facilities</a>
+    <a href="packages.html">Packages</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="booking.html">Booking</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<!-- HERO (full screen) -->
+<section class="hero-full" id="home">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <h2 class="hero-title">Welcome to Maharashtra Tourism</h2>
+        <p class="hero-subtitle">Discover Maharashtra's hills, beaches, wildlife and spiritual destinations.</p>
+
+        <div class="hero-actions">
+            <a class="btn btn-primary" href="booking.html">Book Now</a>
+            <a class="btn btn-secondary" href="packages.html">Explore Packages</a>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Destinations -->
+<section class="section" id="featured">
+    <h2 class="section-title">Featured Destinations</h2>
+    <p class="section-lead">Curated getaways across Maharashtra—comfortable stays, exciting sightseeing, and smooth travel.</p>
+
+    <div class="card-grid">
+        <article class="card">
+            <img src="images/bus1.jpg" alt="Mahabaleshwar">
+            <div class="card-body">
+                <h3>Mahabaleshwar</h3>
+                <p>Scenic hill station & strawberry farms.</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="images/bus3.jpg" alt="Lonavala">
+            <div class="card-body">
+                <h3>Lonavala</h3>
+                <p>Lush greenery & misty roads.</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="images/ali.jpg" alt="Alibag">
+            <div class="card-body">
+                <h3>Alibag</h3>
+                <p>Beaches & coastal relaxation.</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="images/trimb.jpg" alt="Shirdi">
+            <div class="card-body">
+                <h3>Shirdi</h3>
+                <p>Sai Baba temple & spirituality.</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="images/tad.jpg" alt="Tadoba">
+            <div class="card-body">
+                <h3>Tadoba</h3>
+                <p>Jungle safari & wildlife spotting.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<!-- Carousel -->
+<section class="section section-dark">
+    <h2 class="section-title">Explore Maharashtra</h2>
+    <p class="section-lead">A quick look at the places you’ll love—mountains, beaches, temples, and jungles.</p>
+
+    <div class="carousel" aria-label="Maharashtra tourist places slider">
+        <div class="carousel-track" id="carouselTrack">
+            <figure class="slide">
+                <img src="images/bus1.jpg" alt="Mahabaleshwar">
+                <figcaption>Mahabaleshwar</figcaption>
+            </figure>
+            <figure class="slide">
+                <img src="images/bus3.jpg" alt="Lonavala">
+                <figcaption>Lonavala</figcaption>
+            </figure>
+            <figure class="slide">
+                <img src="images/ali.jpg" alt="Alibag">
+                <figcaption>Alibag</figcaption>
+            </figure>
+            <figure class="slide">
+                <img src="images/trimb.jpg" alt="Shirdi">
+                <figcaption>Shirdi</figcaption>
+            </figure>
+            <figure class="slide">
+                <img src="images/tad.jpg" alt="Tadoba">
+                <figcaption>Tadoba</figcaption>
+            </figure>
+        </div>
+
+        <div class="carousel-controls">
+            <button class="icon-btn" type="button" aria-label="Previous slide" onclick="carouselPrev()">◀</button>
+            <button class="icon-btn" type="button" aria-label="Next slide" onclick="carouselNext()">▶</button>
+        </div>
+
+        <div class="carousel-dots" role="tablist" aria-label="Slider pagination">
+            <button class="dot active" type="button" aria-label="Go to slide 1" onclick="carouselGo(0)"></button>
+            <button class="dot" type="button" aria-label="Go to slide 2" onclick="carouselGo(1)"></button>
+            <button class="dot" type="button" aria-label="Go to slide 3" onclick="carouselGo(2)"></button>
+            <button class="dot" type="button" aria-label="Go to slide 4" onclick="carouselGo(3)"></button>
+            <button class="dot" type="button" aria-label="Go to slide 5" onclick="carouselGo(4)"></button>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="section" id="why">
+    <h2 class="section-title">Why Choose Us</h2>
+    <p class="section-lead">Effortless planning, reliable transport, and unforgettable experiences.</p>
+
+    <div class="feature-list">
+        <div class="feature">
+            <div class="feature-icon" aria-hidden="true">🚌</div>
+            <h3>Comfortable Buses</h3>
+            <p>AC luxury and sleeper options with safety-first travel.</p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon" aria-hidden="true">🏨</div>
+            <h3>Trusted Stays</h3>
+            <p>Handpicked hotels to match every itinerary.</p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon" aria-hidden="true">🗺️</div>
+            <h3>Curated Itineraries</h3>
+            <p>From temples to wildlife, everything is planned for you.</p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon" aria-hidden="true">⭐</div>
+            <h3>Customer Support</h3>
+            <p>Quick guidance before and during your journey.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section section-soft">
+    <h2 class="section-title">Customer Testimonials</h2>
+    <p class="section-lead">Real travelers, real experiences.</p>
+
+    <div class="testimonial-grid">
+        <article class="testimonial">
+            <p class="quote">“Smooth booking and excellent bus service. Had an amazing trip!”</p>
+            <p class="author"><b>— Riya S.</b></p>
+        </article>
+
+        <article class="testimonial">
+            <p class="quote">“Well-planned packages and comfortable hotels. Highly recommended.”</p>
+            <p class="author"><b>— Prakash K.</b></p>
+        </article>
+
+        <article class="testimonial">
+            <p class="quote">“Loved the Maharashtra tour. Everything felt organized and safe.”</p>
+            <p class="author"><b>— Sneha M.</b></p>
+        </article>
+    </div>
+</section>
+
+<!-- Statistics -->
+<section class="stats" aria-label="Tourism statistics">
+    <div class="stat">
+        <div class="stat-number">50K+</div>
+        <div class="stat-label">Tourists Served</div>
+    </div>
+    <div class="stat">
+        <div class="stat-number">25+</div>
+        <div class="stat-label">Destinations</div>
+    </div>
+    <div class="stat">
+        <div class="stat-number">120+</div>
+        <div class="stat-label">Buses Covered</div>
+    </div>
+    <div class="stat">
+        <div class="stat-number">98%</div>
+        <div class="stat-label">Happy Customers</div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-inner">
+        <p>© 2026 Maharashtra Tourism | All Rights Reserved</p>
+        <div class="social" aria-label="Social media links">
+            <a class="social-icon" href="#" aria-label="Facebook">f</a>
+            <a class="social-icon" href="#" aria-label="Instagram">⌁</a>
+            <a class="social-icon" href="#" aria-label="Twitter">𝕏</a>
+            <a class="social-icon" href="#" aria-label="YouTube">▶</a>
+        </div>
+    </div>
+</footer>
+
+<script>
+// Minimal JS for carousel (kept on this page only)
+const track = document.getElementById('carouselTrack');
+const dots = Array.from(document.querySelectorAll('.dot'));
+let index = 0;
+const slideCount = dots.length;
+
+function updateCarousel() {
+    const slideWidth = document.querySelector('.slide').getBoundingClientRect().width;
+    track.style.transform = `translateX(${-index * slideWidth}px)`;
+    dots.forEach((d, i) => d.classList.toggle('active', i === index));
+}
+
+function carouselPrev() {
+    index = (index - 1 + slideCount) % slideCount;
+    updateCarousel();
+}
+
+function carouselNext() {
+    index = (index + 1) % slideCount;
+    updateCarousel();
+}
+
+function carouselGo(i) {
+    index = Math.max(0, Math.min(slideCount - 1, i));
+    updateCarousel();
+}
+
+window.addEventListener('resize', updateCarousel);
+updateCarousel();
+
+// Auto-play
+setInterval(() => {
+    carouselNext();
+}, 3500);
+</script>
+
+</body>
+</html>
+
